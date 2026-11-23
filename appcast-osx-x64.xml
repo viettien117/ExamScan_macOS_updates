@@ -6,7 +6,12 @@
     <description>Auto-update feed for ExamScan on macOS (Intel)</description>
     <language>vi</language>
 
-  <item><title>Version 1.1.12</title><pubDate>Sat, 14 Nov 2026 13:20:45 +0700</pubDate><sparkle:version>1.1.12</sparkle:version><description><![CDATA[
+  <item><title>Version 1.1.13</title><pubDate>Mon, 23 Nov 2026 10:22:13 +0700</pubDate><sparkle:version>1.1.13</sparkle:version><description><![CDATA[
+        <h3>Version 1.1.13</h3>
+        <p>Nâng cấp trải nghiệm người dùng.
+
+• Cải thiện giao diện, sửa lỗi nhỏ và tăng độ ổn định.</p>
+      ]]></description><enclosure url="https://github.com/viettien117/ExamScan_macOS_updates/releases/download/v1.1.13/ExamScan-1.1.13-osx-x64.zip" length="56237624" type="application/octet-stream" sparkle:version="1.1.13" sparkle:os="macos" sparkle:edSignature="b0EFfD4brMN0yc3cn7kyEldbP5uaPkGY/txNI2Nq0sOLAAFzwKe0GOlP3iA3ku6+vWTa56D5jWQkdsztyyJDBQ==" /></item><item><title>Version 1.1.12</title><pubDate>Sat, 14 Nov 2026 13:20:45 +0700</pubDate><sparkle:version>1.1.12</sparkle:version><description><![CDATA[
         <h3>Version 1.1.12</h3>
         <p>Nâng cấp trải nghiệm người dùng.
 
