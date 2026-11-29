@@ -6,7 +6,10 @@
     <description>Auto-update feed for ExamScan on macOS (Apple Silicon)</description>
     <language>vi</language>
 
-  <item><title>Version 1.1.13</title><pubDate>Mon, 23 Nov 2026 10:22:12 +0700</pubDate><sparkle:version>1.1.13</sparkle:version><description><![CDATA[
+  <item><title>Version 1.1.14</title><pubDate>Sun, 29 Nov 2026 10:15:11 +0700</pubDate><sparkle:version>1.1.14</sparkle:version><description><![CDATA[
+        <h3>Version 1.1.14</h3>
+        <p>Hỗ trợ phiếu có rọc phách (số phách) của ExamSheet: nhận số phách tô hoặc ghi tay, cột Số phách trong file kết quả. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
+      ]]></description><enclosure url="https://github.com/viettien117/ExamScan_macOS_updates/releases/download/v1.1.14/ExamScan-1.1.14-osx-arm64.zip" length="53789890" type="application/octet-stream" sparkle:version="1.1.14" sparkle:os="macos" sparkle:edSignature="krLBhyPSOhPc2xVrimf5ptV/D5CFvr2Qcl4MAT7HgpgUhZsLeQBJCOPbBQKwVrMTlRDDMP1u5xmihF2OBdzFBQ==" /></item><item><title>Version 1.1.13</title><pubDate>Mon, 23 Nov 2026 10:22:12 +0700</pubDate><sparkle:version>1.1.13</sparkle:version><description><![CDATA[
         <h3>Version 1.1.13</h3>
         <p>Nâng cấp trải nghiệm người dùng.
 
