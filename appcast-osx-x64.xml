@@ -6,7 +6,10 @@
     <description>Auto-update feed for ExamScan on macOS (Intel)</description>
     <language>vi</language>
 
-  <item><title>Version 1.1.14</title><pubDate>Sun, 29 Nov 2026 10:15:12 +0700</pubDate><sparkle:version>1.1.14</sparkle:version><description><![CDATA[
+  <item><title>Version 1.1.15</title><pubDate>Sat, 12 Dec 2026 13:16:40 +0700</pubDate><sparkle:version>1.1.15</sparkle:version><description><![CDATA[
+        <h3>Version 1.1.15</h3>
+        <p>Xuất ảnh kết quả từng học sinh (PNG, kèm ảnh phiếu tùy chọn) để gửi cho học sinh, phụ huynh. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
+      ]]></description><enclosure url="https://github.com/viettien117/ExamScan_macOS_updates/releases/download/v1.1.15/ExamScan-1.1.15-osx-x64.zip" length="56253532" type="application/octet-stream" sparkle:version="1.1.15" sparkle:os="macos" sparkle:edSignature="JpMm90PUJINxVvdew73vq7mrzETC5P8mh5YNZ9exd6iRtC9E1/3oWoj0EuI669fK0M28TwBZsJFYw1S6fzc6DA==" /></item><item><title>Version 1.1.14</title><pubDate>Sun, 29 Nov 2026 10:15:12 +0700</pubDate><sparkle:version>1.1.14</sparkle:version><description><![CDATA[
         <h3>Version 1.1.14</h3>
         <p>Hỗ trợ phiếu có rọc phách (số phách) của ExamSheet: nhận số phách tô hoặc ghi tay, cột Số phách trong file kết quả. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
       ]]></description><enclosure url="https://github.com/viettien117/ExamScan_macOS_updates/releases/download/v1.1.14/ExamScan-1.1.14-osx-x64.zip" length="56243319" type="application/octet-stream" sparkle:version="1.1.14" sparkle:os="macos" sparkle:edSignature="LwwtlF1OqGa29G60nLdP8JXpHSK/YlkQh9vcCve2JWcWgezwtqbVX81ITlan/i9IPeNyJyuw7ulU9emRvrkjCw==" /></item><item><title>Version 1.1.13</title><pubDate>Mon, 23 Nov 2026 10:22:13 +0700</pubDate><sparkle:version>1.1.13</sparkle:version><description><![CDATA[
