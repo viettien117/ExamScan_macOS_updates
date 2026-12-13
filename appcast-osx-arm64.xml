@@ -6,7 +6,10 @@
     <description>Auto-update feed for ExamScan on macOS (Apple Silicon)</description>
     <language>vi</language>
 
-  <item><title>Version 1.1.15</title><pubDate>Sat, 12 Dec 2026 13:16:38 +0700</pubDate><sparkle:version>1.1.15</sparkle:version><description><![CDATA[
+  <item><title>Version 1.1.17</title><pubDate>Sun, 13 Dec 2026 15:04:19 +0700</pubDate><sparkle:version>1.1.17</sparkle:version><description><![CDATA[
+        <h3>Version 1.1.17</h3>
+        <p>Hỗ trợ phiếu tới 100 câu; ảnh kết quả của phiếu nhiều câu rõ hơn. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
+      ]]></description><enclosure url="https://github.com/viettien117/ExamScan_macOS_updates/releases/download/v1.1.17/ExamScan-1.1.17-osx-arm64.zip" length="53802569" type="application/octet-stream" sparkle:version="1.1.17" sparkle:os="macos" sparkle:edSignature="VX6tiTcB8TwntPp3VMIZtdqK7RbfMWZ5etxOKrPgvYc1Mc6B/7/iN/tGSBmWJCFouVNa45DsZxaRgZkTqLgkCQ==" /></item><item><title>Version 1.1.15</title><pubDate>Sat, 12 Dec 2026 13:16:38 +0700</pubDate><sparkle:version>1.1.15</sparkle:version><description><![CDATA[
         <h3>Version 1.1.15</h3>
         <p>Xuất ảnh kết quả từng học sinh (PNG, kèm ảnh phiếu tùy chọn) để gửi cho học sinh, phụ huynh. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
       ]]></description><enclosure url="https://github.com/viettien117/ExamScan_macOS_updates/releases/download/v1.1.15/ExamScan-1.1.15-osx-arm64.zip" length="53800094" type="application/octet-stream" sparkle:version="1.1.15" sparkle:os="macos" sparkle:edSignature="EufskvJe34fRn8sOtKhFE3dxPnVrx5nnBkRcCMFTRpgtzUB1csW4yaCj5++CKvMqkY87ZpKD/6QvJYkLYCpODg==" /></item><item><title>Version 1.1.14</title><pubDate>Sun, 29 Nov 2026 10:15:11 +0700</pubDate><sparkle:version>1.1.14</sparkle:version><description><![CDATA[
